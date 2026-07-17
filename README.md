@@ -1,6 +1,6 @@
 just Koller
 
-now building on stealth
+now building in stealth
 
 prev dx engineer @ [xmcp](https://xmcp.dev/)
 
