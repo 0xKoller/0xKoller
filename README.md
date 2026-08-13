@@ -2,7 +2,7 @@ just Koller
 
 now building in stealth
 
-prev dx engineer @ [xmcp](https://xmcp.dev/)
+prev dx engineer and maintainer @ [xmcp](https://xmcp.dev/)
 
 I am listening to
 
