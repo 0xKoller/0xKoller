@@ -1,6 +1,6 @@
 just Koller
 
-now building in stealth
+now building @ [heyrabbit](https://www.heyrabbit.app/)
 
 prev dx engineer and maintainer @ [xmcp](https://xmcp.dev/)
 
